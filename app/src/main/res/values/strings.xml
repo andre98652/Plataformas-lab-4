@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">lab 4</string>
+    <!-- Home -->
+    <string name="title_restaurant">Restaurante Sazón</string>
+    <string name="action_make_order">Hacer pedido</string>
+    <string name="snackbar_order_received">Tu pedido fue recibido</string>
+
+    <!-- Accesibilidad -->
+    <string name="cd_title_home">Título de la pantalla de inicio</string>
+    <string name="hint_accessibility">Escala de fuente del sistema: %1$s</string>
+</resources>
